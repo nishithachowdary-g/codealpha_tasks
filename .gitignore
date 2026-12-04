@@ -1,0 +1,22 @@
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Build outputs & local databases
+dist/
+build/
+staticfiles/
+*.sqlite3
+*.sqlite3-journal
+*.db
+*.log

@@ -1,0 +1,7 @@
+-r base.txt
+
+# Testing & Code Quality
+pytest>=9.2.0,<10.0
+pytest-django>=4.14.0,<5.0
+factory-boy>=3.3.3,<4.0
+ruff>=0.17.6,<1.0

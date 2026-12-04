@@ -1,0 +1,12 @@
+{
+  "name": "relay-backend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Django + DRF backend for RELAY",
+  "scripts": {
+    "run": "python manage.py runserver 0.0.0.0:8000",
+    "migrate": "python manage.py migrate",
+    "createuser": "python manage.py createsuperuser",
+    "test": "python manage.py test"
+  }
+}

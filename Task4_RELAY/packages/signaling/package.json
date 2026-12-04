@@ -1,0 +1,22 @@
+{
+  "name": "relay-signaling",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Node.js + Socket.IO signaling server for RELAY",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.7.5",
+    "yjs": "^13.6.33"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.4"
+  }
+}

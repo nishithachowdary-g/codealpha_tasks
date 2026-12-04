@@ -1,0 +1,4 @@
+-r base.txt
+
+# Production WSGI server
+gunicorn>=25.1.0,<26.0
